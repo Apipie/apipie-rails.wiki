@@ -1,25 +1,30 @@
 # REST API DOCUMENTATION TOOL
-## DSL DESIGN
 
-Resources will be declared automatically *restapi* gem.
+## What?
+
+## Why?
+
+## DSL design
 
 ### Resource Annotations
 
 Path will be taken from routes declaration.
 
-	api :version => "2", :desc => "this resource is..."
-	# models attributes can be described here
-	# specify which attributes are public (shown in api), all by default
-	params :id, :name
-	class UserController < ApplicationController...
-
+```ruby
+api :version => "2", :desc => "this resource is..."
+# models attributes can be described here
+# specify which attributes are public (shown in api), all by default
+params :id, :name
+class UserController < ApplicationController...
+```
 ### Method Annotations
 
-Path will be taken from routes. 
-HTTP operation can be taken from routes but some methods can support more than one so developer.
+URL path to methods will be taken from routes. 
+HTTP operation can be taken from routes but some methods can support more than one.
 
 Example for resource User:
- 
+
+```ruby 
 	api :method => :get, :desc => "Get user resource. (one line method description)"
 	param :id, *validator*, :desc => "User identifier" [,:required => true, :multiple => false, :type => "integer"]
 	error :description => "User not found", :code => 404
@@ -40,6 +45,7 @@ Example for resource User:
 	def create
 	  user = User.create!(params[:user])
 	end
+```
 
 *validator* can be one of
 

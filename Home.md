@@ -1,1 +1,1 @@
-Welcome to the rails-restapi wiki!
+[Extractor](https://github.com/Pajk/rails-restapi/wiki/Extractor)

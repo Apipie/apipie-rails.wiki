@@ -1,2 +1,2 @@
-* [Extractor](https://github.com/Pajk/rails-restapi/wiki/Extractor)
-* [CLI client](https://github.com/Pajk/rails-restapi/wiki/CLI-client)
+* [Extractor](https://github.com/Pajk/apipie-rails/wiki/Extractor)
+* [CLI client](https://github.com/Pajk/apipie-rails/wiki/CLI-client)

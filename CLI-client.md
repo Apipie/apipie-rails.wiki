@@ -1,4 +1,4 @@
-If you provide enough info about your API, you can generate simple CLI client. It is rather skeleton but sufficient for simple use. There is rake task for it: <tt>rake restapi:client</tt>.
+If you provide enough info about your API, you can generate simple CLI client. It is rather skeleton but sufficient for simple use. There is rake task for it: <tt>rake apipie:client</tt>.
 
 This task create directory named *app_name_client* with client files.
 It uses [REST Client](https://github.com/archiloque/rest-client) for HTTP communication and [Thor](https://github.com/wycats/thor) for easy interaction from cli.
@@ -16,7 +16,7 @@ It uses [REST Client](https://github.com/archiloque/rest-client) for HTTP commun
 
 Generated file structure makes it very easy to create a CLI client gem. Just follow these steps:
 
-1. Run `rake restapi:client` which creates app_name_client directory
+1. Run `rake apipie:client` which creates app_name_client directory
 2. Run `bundle gem app_name_client` and respond 'n' to all questions
 3. Add `require 'app_name_client/version'` to `lib/app_name_client.rb'
 4. [optional] Add new line `gemspec` to your `Gemfile` and move all dependencies to `app_name_client.gemspec`, for each gem add line `gem.add_runtime_dependency 'gem_name', 'gem_version'`

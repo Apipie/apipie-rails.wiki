@@ -5,17 +5,17 @@ the yml file to be used for example purposes.
 Usage:
 
     # record examples
-    RESTAPI_RECORD=examples rails s
+    APIPIE_RECORD=examples rails s
 
     # update params
-    RESTAPI_RECORD=params rails s
+    APIPIE_RECORD=params rails s
 
     # both
-    RESTAPI_RECORD=all rails s
+    APIPIE_RECORD=all rails s
 
 It can be also used with functional tests like this:
 
-    RESTAPI_RECORD=all rake test:functionals
+    APIPIE_RECORD=all rake test:functionals
 
 The documentation generated with recorded will be kept updated by the script
 only until the disclaimer line is above the generated code - once you remove it
@@ -29,7 +29,7 @@ using config e.g.:
 
 There is also new rake task to update apis from routes:
 
-    rake restapi:update_from_routes
+    rake apipie:update_from_routes
 
 This task updates the api's even when the disclaimer line isn't there. However
 it keeps your custom comments.

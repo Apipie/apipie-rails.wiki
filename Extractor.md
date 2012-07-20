@@ -2,7 +2,7 @@ it watches requests and responses to your application and generates the
 documentation from this data. It's also able to save the requests/responses to
 the yml file to be used for example purposes.
 
-Usage:
+Usage: (for version <=0.0.6 use RESTAPI_RECORD instead of APIPIE_RECORD)
 
     # record examples
     APIPIE_RECORD=examples rails s

@@ -1,4 +1,6 @@
-If you provide enough info about your API, you can generate simple CLI client. It is rather skeleton but sufficient for simple use. There is rake task for it: <tt>rake apipie:client</tt>.
+If you provide enough info about your API, you can generate simple CLI client. It is rather skeleton but sufficient for simple use. There is rake task for it: <tt>rake apipie:client</tt>. If you need just ruby bindings (to include them as gem in another application), run `rake apipie:client:bindings`. 
+
+Both task have one optional argument `suffix`, you can use it to specify fully customized name, default suffix is "_client". Generated client name consist of "app name from config"+"suffix".
 
 This task create directory named *app_name_client* with client files.
 It uses [REST Client](https://github.com/archiloque/rest-client) for HTTP communication and [Thor](https://github.com/wycats/thor) for easy interaction from cli.

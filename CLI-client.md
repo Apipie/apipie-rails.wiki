@@ -17,12 +17,9 @@ It uses [REST Client](https://github.com/archiloque/rest-client) for HTTP commun
 Generated file structure makes it very easy to create a CLI client gem. Just follow these steps:
 
 1. Run `rake apipie:client` which creates app_name_client directory
-2. Run `bundle gem app_name_client` and respond 'n' to all questions
-3. Add `require 'app_name_client/version'` to `lib/app_name_client.rb'
-4. [optional] Add new line `gemspec` to your `Gemfile` and move all dependencies to `app_name_client.gemspec`, for each gem add line `gem.add_runtime_dependency 'gem_name', 'gem_version'`
-5. Edit `app_name_client.gemspec` - add all neccessary info (description, summary, author...) 
-6. `git add app_name_client`
-7. `rake -T` to see what you can do (build, install, release)
-8. `rake build` to create .gem file in pkg directory (alternative is `gem build app_name_client.gemspec`)
-9. Be happy
+2. Edit `app_name_client.gemspec` - add all neccessary info (remove TODOs) 
+3. `git add app_name_client`
+4. `rake -T` to see what you can do (build, install, release)
+5. `rake build` to create .gem file in pkg directory (alternative is `gem build app_name_client.gemspec`)
+6. Be happy
 

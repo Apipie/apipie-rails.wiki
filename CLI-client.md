@@ -23,3 +23,16 @@ Generated file structure makes it very easy to create a CLI client gem. Just fol
 5. `rake build` to create .gem file in pkg directory (alternative is `gem build app_name_client.gemspec`)
 6. Be happy
 
+## OAuth
+
+If you supply :oauth option client signs requests using OAuth 2-ledged protocol.
+
+```ruby
+module ForemanClient
+  def self.client_config
+    @client_config ||= { :base_url => "http://localhost:3001",
+                         :oauth    => { :consumer_key    => 'katello',
+                                        :consumer_secret => 'shhhh' } }
+  end
+end
+```

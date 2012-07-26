@@ -2,7 +2,7 @@ If you provide enough info about your API, you can generate simple CLI client. I
 
 Both task have one optional argument `suffix`, you can use it to specify fully customized name, default suffix is "_client". Generated client name consist of "app name from config"+"suffix".
 
-This task create directory named *app_name_client* with client files.
+This task create directory named *app_name_suffix* with client files.
 It uses [REST Client](https://github.com/archiloque/rest-client) for HTTP communication and [Thor](https://github.com/wycats/thor) for easy interaction from cli.
 
 ## Example usage:

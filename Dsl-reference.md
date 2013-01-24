@@ -28,7 +28,7 @@ Common params for all method defined in controller/child controllers.
 What url is the resource available under.
 
 ##### api_versions (also api_version)
-What versions does the controller define the resource. (See [Versionsing](wiki/Versioning) for details.)
+What versions does the controller define the resource. (See [Versionsing](Versioning) for details.)
 
 ##### formats
 request / response formats.
@@ -97,7 +97,7 @@ You can use this +api+ method more than once for one method. It could
 be useful when there are more routes mapped to it.
 
 ##### api_versions (also api_version)
-What version(s) does the action belong to. (See [Versionsing](wiki/Versioning) for details.)
+What version(s) does the action belong to. (See [Versionsing](Versioning) for details.)
 
 ##### param
 Look at Parameter description section for details.
@@ -153,7 +153,7 @@ in cooperation with block given to param method to describe nested parameters.
 The first argument is parameter name as a symbol.
 
 ##### validator
-Second parameter is parameter validator, choose one from section [Validators](wiki/Validators)
+Second parameter is parameter validator, choose one from section [Validators](Validators)
 
 ##### desc
 Parameter description.

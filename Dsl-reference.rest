@@ -30,7 +30,7 @@ api_base_url
   What url is the resource available under.
 
 api_versions (also api_version)
-  What versions does the controller define the resource. (See [Versionsing](wiki/Versioning) for details.)
+  What versions does the controller define the resource. (See Versioning_ for details.)
 
 formats
   request / response formats.
@@ -86,7 +86,7 @@ end
 
 
 Method Description
-~~~~~~~~~~~~~~~~~~
+------------------
 
 Then describe methods available to your API.
 
@@ -99,7 +99,7 @@ api
   be useful when there are more routes mapped to it.
 
 api_versions (also api_version)
-  What version(s) does the action belong to. (See [Versionsing](wiki/Versioning) for details.)
+  What version(s) does the action belong to. (See Versioning_ for details.)
 
 param
   Look at Parameter description section for details.
@@ -146,7 +146,7 @@ end
 ```
 
 Parameter Description
-~~~~~~~~~~~~~~~~~~~~~
+---------------------
 
 Use ``param`` to describe every possible parameter. You can use Hash validator
 in cooperation with block given to param method to describe nested parameters.
@@ -178,3 +178,5 @@ def create
   #...
 end
 ```
+
+.. _Versioning: Versioning

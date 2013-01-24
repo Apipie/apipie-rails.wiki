@@ -28,7 +28,7 @@ Common params for all method defined in controller/child controllers.
 What url is the resource available under.
 
 ##### api_versions (also api_version)
-What versions does the controller define the resource. (See [Versionsing](Versioning) for details.)
+What versions does the controller define the resource. (See [Versioning](Versioning) for details.)
 
 ##### formats
 request / response formats.

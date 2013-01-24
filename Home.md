@@ -1,4 +1,4 @@
-* [DSL Reference](DSL-Reference)
+* [DSL Reference](wiki/DSL-Reference)
 * [Configuration Reference](Configuration-Reference)
 * [Markup](Markup)
 * [Versioning](Versioning)

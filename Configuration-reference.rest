@@ -1,4 +1,4 @@
-Create configuration file in e.g. */config/initializers/apipie.rb*.
+Create configuration file in e.g. ``/config/initializers/apipie.rb``.
 You can set  application name, footer text, API and documentation base URL
 and turn off validations. You can also choose your favorite markup language
 of full descriptions.
